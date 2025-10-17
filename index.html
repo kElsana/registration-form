@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <!-- Tailwind css CDN LINK -->
+     <link href="
+      https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css
+      " rel="stylesheet">
+</head>
+<style>
+    input{
+        border-bottom: 2px black solid ;
+    }
+</style>
+<body>
+    <section class="container bg-red-300 p-6 rounded shadow-md w-full max-w-2xl m-6 mx-auto">
+        <h1 class="font-bold text-center p-4 m-4 text-4xl">Registration Form</h1>
+        <form class="font-bold text-xl space-y-4">
+            <table>
+                <tr>
+                    <td ><label>Name </label></td>
+                    <td><input id="name" class="text-xl w-full m-4 ml-6 p-2 sm:w-4/8 bg-transparent focus:outline-none" type="text" placeholder="Enter you Name"></td>
+                    
+                </tr>
+                <tr>
+                    <td></td>
+                    <td class="text-xs text-center font-medium text-red-500" ><p id="nameResult"></p></td>
+                </tr>
+                <tr>
+                    <td><label>Email </label></td>
+                    <td><input id="email" class="text-xl w-full m-4 ml-6 p-2 sm:w-4/8 bg-transparent  focus:outline-none" type="Email" placeholder="Enter you Email"></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td class="text-xs text-center font-medium text-red-500" ><p id="emailResult"></p></td>
+                </tr>
+                <tr>
+                    <td><label>Password </label></td>
+                    <td><input id="password" class="text-xl w-full m-4 ml-6 p-2 sm:w-4/8 bg-transparent  focus:outline-none" type="password" placeholder="Enter you Password"></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td class="text-xs text-center font-medium text-red-500" ><p id="passwordResult"></p></td>
+                </tr>
+            </table>
+        </form>
+        <button id="submit" class="mt-4 px-4 py-2 text-xl font-bold bg-red-200 shadow-md hover:bg-red-400 transition rounded">Register</button>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
